@@ -112,6 +112,20 @@ ChatGPT should be invited only for:
 
 ChatGPT should not be involved in routine weekly maintenance.
 
+### Narrow exception: existing scheduled ChatGPT reports
+
+The Research Director (David) gives standing approval for exactly these three existing ChatGPT schedules to prepare and deliver their own reports in their original conversations and publish routine updates directly to `main` in this repository:
+
+| Existing schedule | Authorized report paths | Authorized existing index |
+|---|---|---|
+| 游戏早报 | `daily/game/news-YYYY-MM-DD.md` | `daily/game/README.md` |
+| 游戏周报 | `reports/game/YYYY-MM-DD-weekly.md` | Only an existing game-weekly index designated by repository guidance, if present |
+| DRL 科技趋势 | `daily/tech/news-YYYY-MM-DD.md`; Monday weekly `reports/YYYY/YYYY-MM-DD-weekXX.md` | `daily/tech/README.md` for its dailies; only an existing tech-weekly index designated by repository guidance, if present |
+
+For these reports and their existing designated index entries only, this standing approval satisfies the pre-commit approval requirement. Do not create an index if one does not already exist. Follow the existing research and editorial standards, check for duplicate reports and concurrent edits before writing, and read back the report and any updated index from `main` before claiming publication. Show the report in its original conversation and state any publication failure accurately.
+
+This exception overrides the default ChatGPT role descriptions and approval rules in this policy and related repository guidance only for the listed schedules and files. Codex remains Chief Research Editor and retains Dashboard, Topics, changelog and other repository maintenance. Standalone trend-signal files, other paths, new schedules, schedule changes, and general ChatGPT publishing are outside this exception; any Dashboard or Topic recommendation belongs in the report, not in a direct edit.
+
 ---
 
 # 4. Editorial Principle
