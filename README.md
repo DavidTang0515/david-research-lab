@@ -21,10 +21,15 @@ David Research Lab 是一个长期维护的中文研究知识库：把经过核�
   <img src="./assets/readme/research-flow.svg" width="100%" alt="研究内容从 Daily 进入 Reports，再沉淀到 Topics 并更新 Dashboard 的流程图。">
 </p>
 
-## 当前栏目
+## 阅读最新研究
 
-- [科技趋势日报](./daily/tech/)：承接 AI、算力、半导体、数字治理和其他科技趋势的每日输入。
-- [游戏日报](./daily/game/)：记录游戏新闻、玩家态度、平台变化和产业信号。
+| 研究方向 | 每日精选 | 每周复盘 |
+|---|---|---|
+| 全球观察 | [全球早报](./daily/global/) | [全球趋势周报](./reports/global/) |
+| 游戏观察 | [游戏早报](./daily/game/) | [游戏产业周报](./reports/game/) |
+
+各栏目首页按日期倒序列出正文和研究主题。查看[全部报告](./reports/)或[历史科技日报](./daily/tech/)。
+
 - [2026 世界杯专区](./daily/world-cup-2026/)：保存赛事期间的日报、动态总览和最终复盘。
 
 这些栏目是输入层，不直接等同于长期结论。只有经过连续观察、再次核验并具备保留价值的信号，才会上升到 Report、Topic 或 Dashboard。

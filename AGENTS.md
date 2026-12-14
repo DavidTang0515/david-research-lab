@@ -220,33 +220,15 @@
 daily/<module>/news-YYYY-MM-DD.md
 ```
 
-趋势信号：
-
-```text
-daily/<module>/trend-signals/YYYY-MM-DD.md
-```
+趋势信号只列在正文。历史文件原位保留。四刊以[研究标准](./guidelines/research-standards.md)及 [发布授权](./EDITORIAL_POLICY.md) 为准。
 
 ### 7.2 周报
 
-路径：
-
-```text
-reports/YYYY/YYYY-MM-DD-weekXX.md
-```
-
-示例：
-
-```text
-reports/2026/2026-06-10-week24.md
-```
+`reports/<global|game>/YYYY-MM-DD-weekly.md`，同时更新该目录 README.md。原 reports/2026/ 仅供历史查阅。
 
 ### 7.3 月报
 
-路径：
-
-```text
-monthly/YYYY-MM.md
-```
+预留 `reports/<global|game>/YYYY-MM-monthly.md`，本次不启用。
 
 ### 7.4 专题
 

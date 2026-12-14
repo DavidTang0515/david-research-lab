@@ -1,5 +1,7 @@
 # Game Daily
 
+[游戏产业周报](../../reports/game/) · [编辑规范](./reporting-guidelines.md)
+
 David Research Lab 的游戏日报栏目，记录经过核实的游戏新闻、国内外玩家态度、初步影响判断和可能的长期趋势信号。
 
 ## Latest Reports

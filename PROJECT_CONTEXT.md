@@ -2,6 +2,8 @@
 
 # David Research Lab (DRL)
 
+2026-12-14 起，[两条研究主线](./README.md)各有早报和周报。先读[四刊标准](./guidelines/research-standards.md)及 EDITORIAL_POLICY.md 的定时发布例外。历史目录不迁移。
+
 ## AI Onboarding Document
 
 欢迎加入 David Research Lab (DRL)。
