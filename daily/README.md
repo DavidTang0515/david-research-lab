@@ -6,8 +6,9 @@
 
 ## 当前栏目
 
-- [Tech Daily](./tech/)
-- [Game Daily](./game/)
+- [全球早报](./global/)
+- [原科技日报档案](./tech/)
+- [游戏早报](./game/)
 - [2026 World Cup Daily](./world-cup-2026/)
 
 ## 内容流转
@@ -15,7 +16,7 @@
 ```text
 Daily
 ↓
-趋势信号
+正文内的趋势信号
 ↓
 Reports
 ↓

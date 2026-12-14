@@ -51,22 +51,17 @@
 
 ## 4. 典型工作流
 
-### 更新游戏日报
+### 阅读与更新四刊
 
-1. 读取 `daily/game/reporting-guidelines.md`。
-2. 按上次生成后至本次生成时的增量窗口收集信息。
-3. 更新 `daily/game/news-YYYY-MM-DD.md`。
-4. 更新 `daily/game/README.md` 最新入口。
-5. 有结构性价值时，生成 `daily/game/trend-signals/YYYY-MM-DD.md`。
-6. 不直接用单期日报修改 Topic 或 Dashboard。
+| 研究方向 | 每日精选 | 每周复盘 |
+|---|---|---|
+| 全球观察 | [全球早报](./daily/global/) | [全球趋势周报](./reports/global/) |
+| 游戏观察 | [游戏早报](./daily/game/) | [游戏产业周报](./reports/game/) |
 
-### 更新本周周报
+各栏目首页按日期倒序列出正文和研究主题。查看[全部报告](./reports/)或[历史科技日报](./daily/tech/)。
 
-1. 收集本周重要变化。
-2. 区分经济、科技、政治、产业和投资变量。
-3. 写入 `reports/YYYY/YYYY-MM-DD-weekXX.md`。
-4. 必要时同步更新 Dashboard。
-5. 只有长期价值明确时，才更新 Topic。
+
+遵循[统一归档规范](./guidelines/research-standards.md)。每日按栏目核实增量，周六复盘七天，周日审计长期判断。每份报告只写正文和本栏目的索引。趋势信号放在正文内。原科技日报和年度目录保留历史入口。
 
 ### 更新 Dashboard
 
